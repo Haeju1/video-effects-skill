@@ -1,0 +1,6 @@
+node_modules/
+video-effects-engine/bin/
+video-effects-engine/public/clips/
+.DS_Store
+*.mp4
+*.mov

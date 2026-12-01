@@ -1,0 +1,9 @@
+{
+  "name": "video-effects",
+  "version": "1.0.0",
+  "description": "18 motion-graphic effects for vertical talking-head videos, one /command each: text behind you, glass charts, freeze-frame stickers, notification stacks and more. Mac.",
+  "author": {"name": "haejuicyy"},
+  "license": "MIT",
+  "keywords": ["video", "reels", "remotion", "effects", "motion graphics"],
+  "skills": "./"
+}

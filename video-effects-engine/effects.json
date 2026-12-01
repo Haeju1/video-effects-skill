@@ -1,0 +1,104 @@
+{
+  "_about": "Every effect: what it does, how long it runs, and its default settings. fx.mjs merges what you ask for over `defaults`. `seconds` is the default length; effects with `fixedLength` always run that long. `cutout` means it needs you cut out of the background.",
+  "effects": {
+    "over-the-shoulder": {
+      "component": "OverShoulder", "title": "Over the shoulder", "seconds": 3.5, "cutout": true,
+      "tagline": "Two glass cards rise from behind your shoulders: before vs after, the new number counting up.",
+      "defaults": {"before": {"value": 4200, "label": "followers"}, "after": {"value": 21300, "label": "followers"}, "delta": "+407%", "labels": ["LAST MONTH", "THIS MONTH"]}
+    },
+    "liquid-glass-chart": {
+      "component": "GlassGraph", "title": "Liquid glass chart", "seconds": 3.5,
+      "tagline": "A smoked-glass bar chart parks on your chest and counts up.",
+      "defaults": {"title": "Followers", "period": "Last 30 days", "total": 21300, "delta": "+18.4%", "values": [3, 5, 6, 9, 12, 15, 19, 24]}
+    },
+    "freeze-frame": {
+      "component": "FreezeFrame", "title": "Freeze frame", "seconds": 3.5, "fixedLength": true, "cutout": true, "ownAudio": true, "holdFrames": 48,
+      "tagline": "Freezes on your gesture, turns you into a sticker with a name tag, then carries on.",
+      "defaults": {"name": "Your Name", "role": "What you do, in a few words"}
+    },
+    "leaderboard": {
+      "component": "TierList", "title": "Leaderboard", "seconds": 3.5,
+      "tagline": "A dark glass S-to-D ranking board fills up under your chin, tile by tile.",
+      "defaults": {"tiers": {
+        "S": [["Claude", "claude"], ["ChatGPT", "chatgpt"], ["Cursor", "cursor"]],
+        "A": [["Gemini", "gemini"], ["Grok", "grok"], ["Midjourney", "midjourney"]],
+        "B": [["DeepSeek", "deepseek"], ["Qwen", "qwen"], ["Mistral", "mistral"]],
+        "C": [["Kimi", "kimi"], ["Copilot", "copilot"]],
+        "D": [["Perplexity", "perplexity"], ["HuggingFace", "huggingface"]]}}
+    },
+    "text-behind": {
+      "component": "TextBehind", "title": "Text behind", "seconds": 2.2, "cutout": true,
+      "tagline": "One huge word rises up behind your head.",
+      "defaults": {"word": "20K"}
+    },
+    "apple-ui-toggles": {
+      "component": "AppleToggles", "title": "Apple UI toggles", "seconds": 3.5,
+      "tagline": "An iOS settings list under your chin, switching on one by one.",
+      "defaults": {"rows": ["One prompt", "Paste into Claude", "Perfect result"]}
+    },
+    "liquid-glass-graph": {
+      "component": "LiquidGlassGraph", "title": "Liquid glass graph", "seconds": 3.5,
+      "tagline": "A glass card with a glowing line chart that draws itself.",
+      "defaults": {"title": "Revenue · this month", "value": 3200, "prefix": "$", "suffix": "", "points": [8, 14, 11, 20, 18, 30, 27, 42, 55]}
+    },
+    "notification-stack": {
+      "component": "NotificationStack", "title": "Notification stack", "seconds": 3.5,
+      "tagline": "iPhone notifications drop in and pile up above your head.",
+      "defaults": {"notes": [
+        {"app": "Stripe", "color": "#635bff", "title": "Payment received", "body": "$1,240.00 from Acme Co."},
+        {"app": "Instagram", "color": "#e1306c", "title": "Your reel is trending", "body": "2,431 new followers today"},
+        {"app": "Claude", "color": "#d97757", "title": "Your edit is ready", "body": "25 clips rendered in 4 min"},
+        {"app": "Gmail", "color": "#ea4335", "title": "Brand deal inquiry", "body": "\"Loved your last video, are you…\""}]}
+    },
+    "chat-bubbles": {
+      "component": "ChatBubbles", "title": "Chat bubbles", "seconds": 3.5,
+      "tagline": "A text thread types out at the bottom of the frame.",
+      "defaults": {"messages": [{"me": false, "text": "how do you edit reels so fast??"}, {"me": true, "text": "one prompt per effect"}, {"me": true, "text": "comment STACK and I'll send them"}]}
+    },
+    "search-bar": {
+      "component": "SearchBar", "title": "Search bar", "seconds": 3.5,
+      "tagline": "A search types out above your head and the suggestions drop down.",
+      "defaults": {"query": "how to edit reels with AI", "completions": [" in 5 minutes", " for free", " prompts"]}
+    },
+    "number-ticker": {
+      "component": "NumberTicker", "title": "Number ticker", "seconds": 3.5, "cutout": true,
+      "tagline": "A huge odometer number rolls up behind your head.",
+      "defaults": {"number": "250,000", "label": "VIEWS THIS MONTH"}
+    },
+    "cursor-click": {
+      "component": "CursorClick", "title": "Cursor click", "seconds": 3.5,
+      "tagline": "A mouse cursor flies in and clicks three buttons around you.",
+      "defaults": {"buttons": ["Generate", "Add captions", "Export"]}
+    },
+    "polaroid-drop": {
+      "component": "PolaroidDrop", "title": "Polaroid drop", "seconds": 3.5,
+      "tagline": "The frame freezes into a polaroid and drops onto a stack of earlier ones.",
+      "defaults": {"captions": ["day 12", "day 40", "day 100"]}
+    },
+    "widget-halo": {
+      "component": "GlassWidgets", "title": "Widget halo", "seconds": 3.5,
+      "tagline": "Frosted glass widgets pop in all around your head.",
+      "defaults": {"count": 20, "countLabel": "This edit", "countSub": "effects · one take", "progressLabel": "Exporting", "name": "Your Name", "handle": "@yourhandle", "statLabel": "Best reel", "stat": "212K", "ring": ["HD", "ready"], "badge": ["Made in", "Claude Code"]}
+    },
+    "clip-ring": {
+      "component": "Orbit", "title": "Clip ring", "seconds": 3.5, "cutout": true,
+      "tagline": "Picture cards circle your head in 3D, passing behind you.",
+      "defaults": {"cards": [{"label": "STATS"}, {"label": "CHAT"}, {"label": "SEARCH"}, {"label": "TOGGLES"}, {"label": "BIG WORD"}, {"label": "POLAROID"}, {"label": "CHART"}, {"label": "RANKING"}]}
+    },
+    "chart-drop": {
+      "component": "ChartDrop", "title": "Chart drop", "seconds": 3.5, "cutout": true,
+      "tagline": "A bar chart drops into the top half and you sit just under it.",
+      "defaults": {"headline": ["Which videos", "actually", "worked"], "bars": [["Q&A", 36], ["Vlogs", 52], ["Tips", 94], ["Tools", 212], ["Prompts", 168], ["Reviews", 121], ["Memes", 47]], "unit": "K"}
+    },
+    "edit-steps": {
+      "component": "Todo", "title": "Edit steps", "seconds": 3.5,
+      "tagline": "A checklist ticks itself off in the lower third.",
+      "defaults": {"title": "Editing your take", "rows": [["Picked the best take", "3 of 9"], ["Cut the pauses", "-4.2s"], ["Synced the captions", "word by word"], ["Added the b-roll", "4 clips"], ["Exported for Reels", "1080×1920"]]}
+    },
+    "edit-panel": {
+      "component": "Timeline", "title": "Edit panel", "seconds": 4.5, "cutout": true,
+      "tagline": "An editing window builds above you while the playhead sweeps.",
+      "defaults": {"headline": ["Watch it", "edit itself"], "tag": "AUTO-EDIT"}
+    }
+  }
+}

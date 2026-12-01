@@ -1,0 +1,13 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "video-effects",
+  "owner": {"name": "haejuicyy"},
+  "plugins": [
+    {
+      "name": "video-effects",
+      "source": "./",
+      "description": "18 motion-graphic effects for vertical talking-head videos, one /command each.",
+      "category": "productivity"
+    }
+  ]
+}
